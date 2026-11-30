@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marco Antonio – Desarrollador web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="bar">
+  <div class="wrap">
+    <strong>Marco Antonio</strong>
+    <nav aria-label="Secciones">
+      <a href="#inicio" class="on">Inicio</a>
+      <a href="#proceso">Cómo trabajo</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="mode" id="mode" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero" id="inicio">
+    <h1>Marco Antonio</h1>
+    <p class="role">Desarrollador web</p>
+    <p class="lead">Quiero crecer en el desarrollo web con HTML, CSS, JavaScript y programación, creando soluciones funcionales y eficientes. Busco experiencia práctica en proyectos reales, trabajando con responsabilidad y orientado a resultados.</p>
+    <div class="actions">
+      <a class="btn fill" href="https://github.com/MarcoAntonioas" target="_blank" rel="noopener">Ver mi GitHub</a>
+      <a class="btn line" href="#contacto">Escribirme</a>
+    </div>
+    <div class="picker">
+      <p>Elegí el color de esta página:</p>
+      <div class="sw" id="sw" role="group" aria-label="Color de acento">
+        <button type="button" style="--c:#2F5BFF" data-c="#2F5BFF" aria-label="Azul" aria-pressed="true"></button>
+        <button type="button" style="--c:#0F766E" data-c="#0F766E" aria-label="Verde azulado" aria-pressed="false"></button>
+        <button type="button" style="--c:#7C3AED" data-c="#7C3AED" aria-label="Violeta" aria-pressed="false"></button>
+        <button type="button" style="--c:#C2410C" data-c="#C2410C" aria-label="Naranja" aria-pressed="false"></button>
+        <button type="button" style="--c:#BE185D" data-c="#BE185D" aria-label="Rosa" aria-pressed="false"></button>
+      </div>
+    </div>
+  </div>
+
+  <section id="proceso">
+    <h2>Cómo trabajo en un proyecto</h2>
+    <p class="sub">Participo en todo el proceso, de la idea al resultado. Tocá cada etapa.</p>
+    <div class="steps" role="tablist" aria-label="Etapas de un proyecto" id="steps">
+      <button role="tab" aria-selected="true" data-i="0">Planificación</button>
+      <button role="tab" aria-selected="false" data-i="1">Maquetación</button>
+      <button role="tab" aria-selected="false" data-i="2">Prueba</button>
+      <button role="tab" aria-selected="false" data-i="3">Mejora</button>
+    </div>
+    <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+    <p class="learn">Aprendo por mi cuenta: incorporo conocimientos y herramientas nuevas de forma constante para mejorar la calidad de lo que desarrollo.</p>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <p class="sub">Desarrollo proyectos web propios con estas tecnologías. Tocá una para ver qué hago con ella.</p>
+    <div class="tech" id="tech">
+      <button type="button" aria-expanded="false"><h3>HTML</h3><small>Ver más</small><p>Estructuro y maqueto las páginas de mis proyectos.</p></button>
+      <button type="button" aria-expanded="false"><h3>CSS</h3><small>Ver más</small><p>Diseño interfaces atractivas y adaptables, pensando en la experiencia del usuario.</p></button>
+      <button type="button" aria-expanded="false"><h3>JavaScript</h3><small>Ver más</small><p>Creo páginas dinámicas y funcionales, y resuelvo errores.</p></button>
+    </div>
+    <h3 class="s">Habilidades blandas</h3>
+    <ul class="chips" id="chips">
+      <li><button type="button" aria-pressed="false">Buena organización</button></li>
+      <li><button type="button" aria-pressed="false">Buena comunicación</button></li>
+      <li><button type="button" aria-pressed="false">Puntualidad</button></li>
+      <li><button type="button" aria-pressed="false">Pensamiento crítico</button></li>
+      <li><button type="button" aria-pressed="false">Creatividad</button></li>
+      <li><button type="button" aria-pressed="false">Personalidad amigable</button></li>
+    </ul>
+  </section>
+
+  <section id="formacion">
+    <h2>Formación e idiomas</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="two">
+      <div class="card">
+        <h3>Técnico en informática</h3>
+        <p>Cursando 6.º año de secundaria en la E.T.N. N.º 35 D.E. 18 Ing. E. Latzina.</p>
+      </div>
+      <div class="card">
+        <div class="lang"><strong>Español</strong><span class="lv" role="img" aria-label="Nativo"><i class="f"></i><i class="f"></i><i class="f"></i></span><span>Nativo</span></div>
+        <div class="lang"><strong>Inglés</strong><span class="lv" role="img" aria-label="Intermedio"><i class="f"></i><i class="f"></i><i></i></span><span>Intermedio</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p class="sub">Si tenés un proyecto o una oportunidad, escribime.</p>
+    <div class="contact">
+      <div class="row"><span><small>Email</small><a href="mailto:antoniochoquehuancap1@gmail.com">antoniochoquehuancap1@gmail.com</a></span><button type="button" data-copy="antoniochoquehuancap1@gmail.com">Copiar</button></div>
+      <div class="row"><span><small>Teléfono</small><a href="tel:+541134358659">(54) 11 3435 8659</a></span><button type="button" data-copy="+54 11 3435 8659">Copiar</button></div>
+      <div class="row"><span><small>GitHub</small><a href="https://github.com/MarcoAntonioas" target="_blank" rel="noopener">github.com/MarcoAntonioas</a></span><button type="button" data-copy="https://github.com/MarcoAntonioas">Copiar</button></div>
+    </div>
+    <p class="live" id="live" aria-live="polite"></p>
+  </section>
+</main>
+<footer><div class="wrap">Hecho con HTML, CSS y JavaScript.</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
